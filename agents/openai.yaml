@@ -1,4 +1,4 @@
 interface:
   display_name: "灵犀结构化会议报告"
-  short_description: "结合录音与文档生成精炼 HTML 报告，包含会议概述、重点事项和我的待办"
-  default_prompt: "使用 $wps-meeting-report，结合会议记录和文档，按“会议概述、重点事项、我的待办”生成简短 HTML 报告，重点按需用流程图或对比表表达。"
+  short_description: "结合录音与文档生成精炼 HTML 报告，包含总结、重点事项和待办"
+  default_prompt: "使用 $wps-meeting-report，结合会议记录和文档，按“总结、重点事项、待办”生成简短 HTML 报告，重点按需用流程图或对比表表达。"
